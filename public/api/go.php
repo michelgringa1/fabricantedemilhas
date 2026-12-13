@@ -8,7 +8,7 @@
    afiliado do mapa. Nunca redireciona para endereco vindo da URL. Sem IP: so um hash de IP + dia.
    Falha ao gravar nunca impede o redirecionamento. */
 $map = [
-    'fabrica-de-milhas' => ['https://go.hotmart.com/Y102512256Q', 'src', 'curso_'],
+    'fabrica-de-milhas' => ['https://go.hotmart.com/Y102512256Q?ap=abd7', 'src', 'curso_'],
     'destrave-suas-milhas' => ['https://go.hotmart.com/Y102512256Q?ap=3f4d', 'src', 'blg_'],
     'rodrigo-goes-instagram' => ['https://go.hotmart.com/Y102512256Q?ap=4b86', 'src', ''],
     'rodrigo-goes-youtube' => ['https://go.hotmart.com/Y102512256Q?ap=11eb', 'src', ''],

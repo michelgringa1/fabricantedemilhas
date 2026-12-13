@@ -2,7 +2,7 @@
   "_comentario": "Fonte unica dos destinos de afiliado (rastreio /go/, D34). api/go.php e gerado daqui por Gestor/go/gerar-go.mjs; src/data/site.ts le subPrefix e o host daqui. Cada ap= da Hotmart e um destino. subPrefix = prefixo fixo do src que a Hotmart ja recebia (curso_, blg_, papo_): o s do botao leva so o resto.",
   "produtos": {
     "fabrica-de-milhas": {
-      "url": "https://go.hotmart.com/Y102512256Q",
+      "url": "https://go.hotmart.com/Y102512256Q?ap=abd7",
       "subParam": "src",
       "subPrefix": "curso_"
     },
